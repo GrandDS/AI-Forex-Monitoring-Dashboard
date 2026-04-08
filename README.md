@@ -1,2 +1,2 @@
 # AI-Forex-Monitoring-Dashboard
-Monitoring workflow for multiple autonomous agents.
+Monitoring forex workflow for multiple autonomous agents.
